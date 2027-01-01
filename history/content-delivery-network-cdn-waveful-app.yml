@@ -1,7 +1,7 @@
 url: $CDN_STATUS_URL
 status: down
 code: 404
-responseTime: 48
-lastUpdated: 2027-01-01T08:30:32.144Z
+responseTime: 40
+lastUpdated: 2027-01-01T12:32:34.211Z
 startTime: 2022-02-25T22:59:41.000Z
 generator: Upptime <https://github.com/upptime/upptime>
