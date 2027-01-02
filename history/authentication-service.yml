@@ -1,7 +1,7 @@
 url: $INTERNAL_STATUS_URL
 status: up
 code: 200
-responseTime: 126
-lastUpdated: 2027-01-02T08:28:09.506Z
+responseTime: 112
+lastUpdated: 2027-01-02T12:29:55.901Z
 startTime: 2022-02-26T12:54:55.000Z
 generator: Upptime <https://github.com/upptime/upptime>
